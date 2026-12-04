@@ -1,0 +1,41 @@
+
+FOR RUN TaskManager
+FOLLOW THESE STEPS
+
+>>>>>>>>>>>>
+
+For backend
+
+cd "D:\todo app\TaskManager\backend"
+npm run dev
+
+-------------
+
+backend Check
+
+http://localhost:5000/api/health
+
+-----------------------------
+
+Agar ya Result aaya terminal ma matlab backend sahi hai
+
+MongoDB connected successfully
+Task Manager Backend Started
+Server: http://localhost:5000
+
+--------------
+for Frontend
+
+cd "D:\todo app\TaskManager\frontend"
+npm run dev
+-------------
+for run TaskManager
+
+npm run dev
+--------------------------
+TaskManager Run On
+
+http://localhost:5173
+
+---------------------
+
